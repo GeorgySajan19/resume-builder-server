@@ -3055,6 +3055,35 @@
       "skill": [],
       "summary": "",
       "id": 102
+    },
+    {
+      "personalDetails": {
+        "fullName": "",
+        "jobTitle": "",
+        "location": ""
+      },
+      "contactDetails": {
+        "email": "",
+        "phoneNumber": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationDetails": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "professionalDetails": {
+        "job": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skill": [],
+      "summary": "",
+      "id": 103
     }
   ],
   "history": [
